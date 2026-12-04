@@ -1,6 +1,6 @@
 {
   "source": "https://www.yugioh-card.com/en/genesys/",
-  "lastUpdated": "2026-12-03T06:44:05.408Z",
+  "lastUpdated": "2026-12-04T14:34:04.213Z",
   "cards": [
     {
       "name": "\"A Case for K9\"",
@@ -89,6 +89,10 @@
     {
       "name": "Angelechy Destrier",
       "points": 1
+    },
+    {
+      "name": "Animimicat",
+      "points": 11
     },
     {
       "name": "Anti-Spell Fragrance",
@@ -267,6 +271,10 @@
       "points": 33
     },
     {
+      "name": "Blue-Eyes Toon Ultimate Dragon",
+      "points": 20
+    },
+    {
       "name": "Bonfire",
       "points": 15
     },
@@ -399,6 +407,10 @@
       "points": 11
     },
     {
+      "name": "Cielo, the Veil of Raise Moon",
+      "points": 7
+    },
+    {
       "name": "Clown Crew Biancaviso",
       "points": 1
     },
@@ -469,6 +481,10 @@
     {
       "name": "Crimson Dragon",
       "points": 80
+    },
+    {
+      "name": "Crimson Dragon Quetzalcoatl",
+      "points": 20
     },
     {
       "name": "Crossout Designator",
@@ -595,6 +611,10 @@
       "points": 40
     },
     {
+      "name": "Dark Rebellion Xyz Dragon, Four Heavenly Dragons",
+      "points": 80
+    },
+    {
       "name": "Dark Ruler No More",
       "points": 2
     },
@@ -635,12 +655,20 @@
       "points": 12
     },
     {
+      "name": "Deep-Eyes White Dragon, the Blue Abyss",
+      "points": 15
+    },
+    {
       "name": "Delinquent Duo",
       "points": 50
     },
     {
       "name": "Demise of the Land",
       "points": 1
+    },
+    {
+      "name": "Demiurge Ema",
+      "points": 33
     },
     {
       "name": "Denglong, First of the Yang Zing",
@@ -1047,6 +1075,10 @@
       "points": 15
     },
     {
+      "name": "Funny Dark Rabbit",
+      "points": 11
+    },
+    {
       "name": "Fusion Destiny",
       "points": 3
     },
@@ -1061,6 +1093,10 @@
     {
       "name": "Gagagaga Girl",
       "points": 15
+    },
+    {
+      "name": "Galaxy Defense Robot Orbital 7",
+      "points": 20
     },
     {
       "name": "Galaxy Photon Dragon",
@@ -1089,6 +1125,10 @@
     {
       "name": "Gateway of the Six",
       "points": 100
+    },
+    {
+      "name": "Gatling Ogre",
+      "points": 51
     },
     {
       "name": "Gem-Knight Lady Lapis Lazuli",
@@ -1273,6 +1313,10 @@
     {
       "name": "Hot Red Dragon Archfiend King Calamity",
       "points": 21
+    },
+    {
+      "name": "Hyper Rank-Up-Magic Ultimate Force",
+      "points": 1
     },
     {
       "name": "Hyper Rank-Up-Magic Utopiforce",
@@ -1479,6 +1523,10 @@
       "points": 4
     },
     {
+      "name": "Kulshe, the Beacon of Raise Moon",
+      "points": 4
+    },
+    {
       "name": "Kuriboh - Multiply!",
       "points": 10
     },
@@ -1537,6 +1585,10 @@
     {
       "name": "Light Barrier",
       "points": 1
+    },
+    {
+      "name": "Lightning Crash",
+      "points": 30
     },
     {
       "name": "Lightning Rod Lord",
@@ -1711,6 +1763,10 @@
       "points": 100
     },
     {
+      "name": "Mind Scan",
+      "points": 50
+    },
+    {
       "name": "Mind Shuffle",
       "points": 40
     },
@@ -1817,6 +1873,10 @@
     {
       "name": "Nekroz of Brionac",
       "points": 7
+    },
+    {
+      "name": "Neo Galaxy-Eyes Photon Dragon - Photon Howling",
+      "points": 20
     },
     {
       "name": "Neptabyss, the Atlantean Prince",
@@ -2017,6 +2077,10 @@
     {
       "name": "Painful Choice",
       "points": 100
+    },
+    {
+      "name": "Perfect Toon World",
+      "points": 15
     },
     {
       "name": "Phantom Fortress Enterblathnir",
@@ -2275,6 +2339,10 @@
       "points": 15
     },
     {
+      "name": "Red Nova Dragon - Burning Soul",
+      "points": 20
+    },
+    {
       "name": "Red Reboot",
       "points": 50
     },
@@ -2309,6 +2377,10 @@
     {
       "name": "Regenesis Warrior",
       "points": 3
+    },
+    {
+      "name": "Reincarnation of the Unchained",
+      "points": 7
     },
     {
       "name": "Reinforcement of the Army",
@@ -2443,6 +2515,10 @@
       "points": 1
     },
     {
+      "name": "Sharna, the Blade of Raise Moon",
+      "points": 4
+    },
+    {
       "name": "Shiina, Twin Tempests of Celestial Thunder",
       "points": 10
     },
@@ -2553,6 +2629,10 @@
     {
       "name": "Spright Starter",
       "points": 11
+    },
+    {
+      "name": "Squeeze, the New Moon of Raise Moon",
+      "points": 10
     },
     {
       "name": "Stardust Dragon - Victim Sanctuary",
@@ -2701,6 +2781,10 @@
     {
       "name": "The Black Goat Laughs",
       "points": 7
+    },
+    {
+      "name": "The Bright Lights of Raise Moon",
+      "points": 10
     },
     {
       "name": "The Bystial Lubellion",
@@ -2855,12 +2939,24 @@
       "points": 5
     },
     {
+      "name": "Triple Borrel Launch",
+      "points": 15
+    },
+    {
       "name": "Triple Tactics Talent",
       "points": 40
     },
     {
       "name": "Triple Tactics Thrust",
       "points": 11
+    },
+    {
+      "name": "Trirealm Rift Delectation",
+      "points": 13
+    },
+    {
+      "name": "Trirealm Rift Vilvortex",
+      "points": 20
     },
     {
       "name": "Trishula, Dragon of the Ice Barrier",
@@ -2881,6 +2977,10 @@
     {
       "name": "Ultimaya Tzolkin",
       "points": 100
+    },
+    {
+      "name": "Unchained Oni of Shyma",
+      "points": 10
     },
     {
       "name": "Upstart Goblin",
@@ -2967,6 +3067,26 @@
       "points": 33
     },
     {
+      "name": "Witchcrafter Celebration",
+      "points": 5
+    },
+    {
+      "name": "Witchcrafter Distortion",
+      "points": 7
+    },
+    {
+      "name": "Witchcrafter Marka",
+      "points": 10
+    },
+    {
+      "name": "Witchcrafter Pupils",
+      "points": 15
+    },
+    {
+      "name": "Witchcrafter Walpurgis",
+      "points": 8
+    },
+    {
       "name": "Witness of the Ancient",
       "points": 33
     },
@@ -2989,6 +3109,26 @@
     {
       "name": "Zalen the Shackled Dragon",
       "points": 13
+    },
+    {
+      "name": "Zenet Cataract",
+      "points": 20
+    },
+    {
+      "name": "Zenet Per Aarkh",
+      "points": 7
+    },
+    {
+      "name": "Zenet Revelator Amenhotep",
+      "points": 3
+    },
+    {
+      "name": "Zenet Revelator Nefertari",
+      "points": 5
+    },
+    {
+      "name": "Zenet-Nakhte Sphinx",
+      "points": 25
     },
     {
       "name": "Zoodiac Barrage",
